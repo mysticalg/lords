@@ -42,3 +42,5 @@ After deployment, your game will be available at:
 2. Attack enemies in melee by walking into them.
 3. Use spells tactically to survive and clear the map.
 4. Win by defeating all enemies.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
