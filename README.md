@@ -44,3 +44,5 @@ After deployment, your game will be available at:
 4. Win by defeating all enemies.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
